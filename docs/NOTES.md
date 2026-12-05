@@ -751,6 +751,9 @@ target audience (teens and adults, to confirm), data safety and ads forms; apply
   blow-up, never a bigger pixel size; (2) Capacitor manifest configChanges orientation|screenSize|smallestScreenSize|screenLayout
   so a fold/rotate never recreates the WebView mid-fight; (3) emulator test: tablet portrait + landscape, 1:1 and 4:3 foldables,
   split-screen, fold/unfold mid-fight (fight state kept); (4) foldable screenshots for the store listing.
+- **Google Play Pass (Jamil 5 Dec 2026):** register interest in the Play Console (Google curates; no ads, no IAP for Pass members,
+  so the full-game unlock must open for them). Paid by engagement share. Check current terms/payout before launch; fits the
+  free opening + one unlock plan. Also look at Google Play's Indie Games Festival and editorial featuring.
 - **Miguel Alberto Ibarra** (secret extra stop after Dask; Jamil): soundly beat Dask, then pay him `BOAT_PRICE` (960) in his
   scene (`if:'gold:960'`, flag `boat`) and his boat takes you to the cult's island fort the next afternoon (Jamil 2 Dec) (ROUTE `{extra:'Miguel',flag:'boat'}`,
   skipped otherwise). A Spaniard, not expecting you: only a leather cuera, in two pieces since 3 Dec (Jamil): skirt 60 then chest 110 (`arm` [0,0,60,110]; rages when both are off, `rageDue`).
